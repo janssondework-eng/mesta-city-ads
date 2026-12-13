@@ -2,20 +2,22 @@
 
 Шесть готовых видео для [mesta.city](https://mesta.city/), от вертикального ролика «Чей-то план на вечер» до трёх версий в горизонтальном формате. В основе сюжета [история о качелях на берегу озера у метро «Озерки»](https://mesta.city/p/60).
 
-[![Макс и Рита на качелях у озера, кадр из Pixel RPG](paper-domino/pixel-rpg/poster.jpg)](<export/Актуальная реклама — Pixel RPG.mp4>)
+[![Смотреть Pixel RPG на Google Диске — Макс и Рита на качелях у озера](paper-domino/pixel-rpg/poster.jpg)](https://drive.google.com/file/d/178aARrFA6Y9rAQC3iaRpwOVt94aDBwsc/view?usp=drivesdk)
 
 ## Готовые видео
 
-Выберите название и нажмите **Download raw file** на странице файла. Для скачивания через браузер нужен доступ к этому приватному репозиторию. Все ролики записаны в MP4 с видео H.264 и звуком AAC.
+Нажмите на название, чтобы посмотреть ролик в Google Диске. Войдите в Google с аккаунтом, у которого есть доступ к [папке с видео](https://drive.google.com/drive/folders/1-GIFMnWzIbvxfXRtPRRTqsbAy5nedmmd). Доступ к приватному репозиторию и к Диску выдаётся отдельно.
 
-| Видео | Кадр | Частота | Длина | Размер | Как собрано |
-|---|---|---:|---:|---:|---|
-| [Pixel RPG](<export/Актуальная реклама — Pixel RPG.mp4>) | 1920 × 1080 | 60 fps | 30 с | 13,0 МБ | [Пиксельный город и чиптюн](paper-domino/pixel-rpg/README.md) |
-| [Манга](<export/Актуальная реклама — Манга.mp4>) | 1920 × 1080 | 60 fps | 30 с | 222,5 МБ | [Иллюстрации и монтаж](paper-domino/manga/README.md) |
-| [Манга · лёгкая копия](<export/Актуальная реклама — Манга (лёгкая).mp4>) | 1920 × 1080 | 60 fps | 30 с | 46,4 МБ | [Сценарий](paper-domino/manga/TREATMENT.md) |
-| [Бумажный город и домино](<export/Актуальная реклама.mp4>) | 1920 × 1080 | 60 fps | 30 с | 116,2 МБ | [Сцены и физика](paper-domino/README.md) |
-| [Чей-то план на вечер](export/mesta-city.mp4) | 1080 × 1920 | 30 fps | 20 с | 45,3 МБ | [Вертикальная версия](film/README.md) |
-| [Чей-то план на вечер · мобильная копия](export/mesta-city-mobile.mp4) | 1080 × 1920 | 30 fps | 20 с | 8,9 МБ | [Проверка экспорта](film/REVIEW.md) |
+| Смотреть на Google Диске | Скачать с GitHub | Формат | Длина | Материалы |
+|---|---|---|---:|---|
+| [▶ Pixel RPG](https://drive.google.com/file/d/178aARrFA6Y9rAQC3iaRpwOVt94aDBwsc/view?usp=drivesdk) | [MP4 · 13,0 МБ](export/Актуальная%20реклама%20—%20Pixel%20RPG.mp4?raw=true) | 1920 × 1080 · 60 fps | 30 с | [Графика и музыка](paper-domino/pixel-rpg/README.md) |
+| [▶ Манга](https://drive.google.com/file/d/1IXdxrJvx52_WJ6dqFt5NS8YCjwbVuqWL/view?usp=drivesdk) | [MP4 · 222,5 МБ](export/Актуальная%20реклама%20—%20Манга.mp4?raw=true) | 1920 × 1080 · 60 fps | 30 с | [Иллюстрации и монтаж](paper-domino/manga/README.md) |
+| [▶ Манга · лёгкая копия](https://drive.google.com/file/d/15sQlZa938rbUTfWjAE5hsGyIT8d7CHTf/view?usp=drivesdk) | [MP4 · 46,4 МБ](export/Актуальная%20реклама%20—%20Манга%20%28лёгкая%29.mp4?raw=true) | 1920 × 1080 · 60 fps | 30 с | [Сценарий](paper-domino/manga/TREATMENT.md) |
+| [▶ Бумажный город и домино](https://drive.google.com/file/d/1rsUubUBKYGVxZJVkZzAVT4Bc1nYeffO_/view?usp=drivesdk) | [MP4 · 116,2 МБ](export/Актуальная%20реклама.mp4?raw=true) | 1920 × 1080 · 60 fps | 30 с | [Сцены и физика](paper-domino/README.md) |
+| [▶ Чей-то план на вечер](https://drive.google.com/file/d/1E_TjEdSG9XoFroiLBILGMVMR4hWv-PqE/view?usp=drivesdk) | [MP4 · 45,3 МБ](export/mesta-city.mp4?raw=true) | 1080 × 1920 · 30 fps | 20 с | [Вертикальная версия](film/README.md) |
+| [▶ Чей-то план на вечер · мобильная копия](https://drive.google.com/file/d/1db1kptOdUrrmdrif9kDgpEwz75B0P0ZM/view?usp=drivesdk) | [MP4 · 8,9 МБ](export/mesta-city-mobile.mp4?raw=true) | 1080 × 1920 · 30 fps | 20 с | [Проверка экспорта](film/REVIEW.md) |
+
+Для просмотра «Манги» и «Бумажного города» на Диске подготовлены более компактные копии с исходным звуком, 1920 × 1080 и 60 кадрами/с. В столбце «Скачать с GitHub» лежат оригинальные MP4.
 
 В [папке с результатами](export/) также лежат [обложка](export/cover.jpg), [раскадровка](export/storyboard.jpg), [архив исходников вертикального ролика](export/mesta-city-source.zip) и [автономная страница просмотра](export/MESTA.html). Скачайте HTML и откройте его локально, чтобы переходить между сценами. [Контрольные суммы SHA-256](export/SHA256SUMS.txt) позволяют проверить все шесть MP4.
 

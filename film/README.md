@@ -1,5 +1,7 @@
 # Места́ · исходники «Чей-то план на вечер»
 
+[▶ Чей-то план на вечер](https://drive.google.com/file/d/1E_TjEdSG9XoFroiLBILGMVMR4hWv-PqE/view?usp=drivesdk) · [▶ Мобильная копия](https://drive.google.com/file/d/1db1kptOdUrrmdrif9kDgpEwz75B0P0ZM/view?usp=drivesdk) · [Скачать мастер](../export/mesta-city.mp4?raw=true) · [Скачать мобильную копию](../export/mesta-city-mobile.mp4?raw=true)
+
 В папке export находятся мастер, облегчённая копия, обложка, кадры и автономный MESTA.html. Последний открывается в браузере без сервера. В нём можно выбрать кадр по названию сцены и продолжить с этого момента обычной кнопкой воспроизведения.
 
 ## Повторная сборка

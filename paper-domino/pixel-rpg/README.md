@@ -1,5 +1,7 @@
 # Места́ · «Ты где?» · Pixel RPG
 
+[▶ Pixel RPG](https://drive.google.com/file/d/178aARrFA6Y9rAQC3iaRpwOVt94aDBwsc/view?usp=drivesdk) · [Скачать оригинал MP4](../../export/Актуальная%20реклама%20—%20Pixel%20RPG.mp4?raw=true)
+
 Готовый ролик лежит в [экспорте](<../../export/Актуальная реклама — Pixel RPG.mp4>). 30 секунд, 1920×1080, 60 кадров/с, стерео. Реплики встроены в игровое окно. Дополнительные субтитры [на русском](subtitles_ru.srt) включают описание звуков.
 
 ## Исходники
