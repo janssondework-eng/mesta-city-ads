@@ -1,0 +1,10 @@
+export/*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.sh text eol=lf
+*.ttf binary
+*.woff2 binary
+*.wav binary
+*.mp3 binary
+*.jpg binary
+*.png binary
+*.zip binary
+export/MESTA.html -text

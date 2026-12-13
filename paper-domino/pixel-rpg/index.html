@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><canvas width="1920" height="1080"></canvas>
+<script type="module">
+import {engine} from './world.js'
+try{
+let c=document.querySelector('canvas'),draw=engine(c.getContext('2d',{alpha:false}))
+window.frame=(n,w)=>{draw(n);let cv=document.createElement('canvas');cv.width=w;cv.height=w*9/16;let q=cv.getContext('2d');q.imageSmoothingEnabled=false;q.drawImage(c,0,0,w,cv.height);return cv.toDataURL('image/jpeg',.99).split(',')[1]}
+}catch(e){console.error(e.stack);window.err=e.stack}</script>

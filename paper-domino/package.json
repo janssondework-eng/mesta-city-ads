@@ -1,0 +1,34 @@
+{
+  "name": "mesta-paper-domino",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src.jsx --no-open",
+    "render": "node shoot.mjs run 0 960 && node shoot.mjs run 960 1800 && node assemble.mjs test/rebuild.mp4",
+    "proof": "node shoot.mjs",
+    "still": "remotion still src.jsx Mesta test/still.jpg --frame=1730 --gl=angle",
+    "prestill": "node -e \"require('fs').mkdirSync('test',{recursive:true})\"",
+    "prerender": "node -e \"require('fs').mkdirSync('test',{recursive:true})\"",
+    "preproof": "node -e \"require('fs').mkdirSync('test',{recursive:true})\"",
+    "premanga": "node -e \"require('fs').mkdirSync('test/manga',{recursive:true})\"",
+    "manga": "remotion render manga/src.jsx Manga test/manga/rebuild.mp4 --public-dir=manga/art --concurrency=4 --crf=15 --jpeg-quality=99 --audio-bitrate=256k --color-space=bt709 --timeout=90000",
+    "manga:studio": "remotion studio manga/src.jsx --public-dir=manga/art --no-open",
+    "prepixel": "node -e \"require('fs').mkdirSync('test/rpg',{recursive:true})\"",
+    "pixel": "remotion render pixel-rpg/src.jsx PixelRPG test/rpg/rebuild.mp4 --public-dir=pixel-rpg/art --concurrency=4 --crf=15 --image-format=png --audio-bitrate=256k --color-space=bt709 --timeout=90000",
+    "pixel:studio": "remotion studio pixel-rpg/src.jsx --public-dir=pixel-rpg/art --no-open"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/merriweather": "^5.3.1",
+    "@fontsource/roboto-condensed": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.187.0"
+  }
+}

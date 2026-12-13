@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script><style>*{margin:0}canvas{width:100%;height:auto;display:block}</style><script type=module>
+import * as T from 'three'
+import {make} from './main.js'
+try{
+let gl=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powerPreference:'high-performance'})
+document.body.appendChild(gl.domElement)
+window.draw=await make(gl,n=>'./public/'+n)
+window.draw(0)
+window.frame=(n,w)=>{window.draw(n);let a=gl.domElement;if(w!=1920){let c=document.createElement('canvas');c.width=w;c.height=w*9/16;let q=c.getContext('2d');q.imageSmoothingQuality='high';q.drawImage(a,0,0,w,c.height);a=c}
+return a.toDataURL('image/jpeg',w==1920?.985:.94).split(',')[1]}
+}catch(e){console.error(e.stack);window.err=e.stack}</script>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vovan OS — единая русская система"
+  short_description: "Маркетинг, медиа, сайты, документы и боты по-русски"
+  default_prompt: "Используй $vovan-os, выполни мою задачу и проверь результат."

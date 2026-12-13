@@ -1,0 +1,10 @@
+.work/
+film/node_modules/
+**/.cache/
+**/__pycache__/
+**/.venv/
+**/.hyperframes/
+*.tmp
+paper-domino/node_modules/
+paper-domino/test/
+paper-domino/.remotion/

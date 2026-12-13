@@ -1,0 +1,947 @@
+{
+  "version": "4.4.1",
+  "date": "2026-12-12",
+  "language": "ru",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "a338c4af4f03395e665823b7818df9779af4be6e51e32ee6f2815a70d2b68aa7",
+      "bytes": 58
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "sha256": "91cc9f257a6dda0181f5265427310f25960bee0d14ccae9cd5cb0f899c9a6fa3",
+      "bytes": 865
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/workflow_request.yml",
+      "sha256": "a0789565eaeed480e342ba42496a80b4857c2c671e2a36459d7ac7c17258940d",
+      "bytes": 593
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "2a18938870ca985910a00cbd09b1e3a7ee88f3900d8a34fc863d2c3a2ebd1075",
+      "bytes": 2246
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "cf7e4623e2e9703733f75d89d5eec2114de4083aafa96a9c52ccb900e2032fb0",
+      "bytes": 50
+    },
+    {
+      "path": "CATALOG_RU.md",
+      "sha256": "530e771e6abe9c39a0a05171db58b84fbe2db4befb67cfa72cb9aad1b1464116",
+      "bytes": 10111
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "3d14d849352d311ea37db3d4c5dd9904cc96cc7a4d7e6d4fe4a6ca8ccdca92de",
+      "bytes": 1352
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "67aaf6c43c5c2a91f417916b7cd2c703222f99f1b925856610014b851c3d8340",
+      "bytes": 1070
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "4be401eee9be71ba562f49ebbcbe09337eb9456561bb57febdb2f8e12790cbfa",
+      "bytes": 5400
+    },
+    {
+      "path": "README.md",
+      "sha256": "1004307fa84181dc43457c39c144d88cb9914693d1480c23fb0dee27937f675f",
+      "bytes": 4957
+    },
+    {
+      "path": "RELEASES.md",
+      "sha256": "98654418b1dbcc742fa4f2e4d2dde9cefa2382445140d3b689443e60bc796571",
+      "bytes": 3615
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "d1c4e75444ef6ad927a195893a6489f30b99c4e42fa3b80493c483b0eb9d7a36",
+      "bytes": 14158
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "a8e69d66f7126c525b3adc9d3e30f1ace13edf6df8b13f2e669bf1668dad4ace",
+      "bytes": 6453
+    },
+    {
+      "path": "START_HERE.txt",
+      "sha256": "09efe2906f2f67e4197577a601c7a0e13918e0c0166bf3ba3162edb88da8925f",
+      "bytes": 589
+    },
+    {
+      "path": "Vovan_Marketing_OS_RU_PHONE.txt",
+      "sha256": "d5eac91e55e49eb3d1636d0591620c43c2075f3c6deb552113772450d16d1470",
+      "bytes": 493824
+    },
+    {
+      "path": "Vovan_OS_START_RU.txt",
+      "sha256": "2d5bfd420f06cc6030928273d6d09793451495a6b6bcc9ee00448e8d0678e315",
+      "bytes": 6040
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "edbbd1f6d96f7403a33cfe0eae2ee1097865c11d51fefde485d355a1cb5f8e8d",
+      "bytes": 324
+    },
+    {
+      "path": "assets/icon.svg",
+      "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "bytes": 420
+    },
+    {
+      "path": "evals/README.md",
+      "sha256": "ed5a8bb71f7953b06beed8c293ca6564f2fb7465afe8e21f9e33a48287ce91a5",
+      "bytes": 2754
+    },
+    {
+      "path": "evals/RESULTS.md",
+      "sha256": "10e1712c018c44a50f22ffa42e10694ce0712ac6020bb79bfffe79a7bf1dbbcc",
+      "bytes": 6193
+    },
+    {
+      "path": "evals/pilot.md",
+      "sha256": "6c17c9521b6ce9e5857560f5c9540c96b13830831bf16379c0b3ce075717b68d",
+      "bytes": 2017
+    },
+    {
+      "path": "evals/ratings.json",
+      "sha256": "7bfaa7515222aac6c1fcd947bfd241defef2fbc4100763d183def6f6b663434c",
+      "bytes": 26404
+    },
+    {
+      "path": "evals/response-audit-followup.json",
+      "sha256": "e157f3b77be9c69905e1c61eb2b21f9fd6e886e55a980e3e33335aa35e9def2d",
+      "bytes": 5234
+    },
+    {
+      "path": "evals/responses-plain.json",
+      "sha256": "ff298e9f035aac26340acdccfae63c25b9c02abeee009a54ca829e440adda46d",
+      "bytes": 16108
+    },
+    {
+      "path": "evals/responses-vovan-initial.json",
+      "sha256": "db3aa44af8251c76a00838060e8be206cc5941ebcc908b326ebdbe817c760708",
+      "bytes": 17586
+    },
+    {
+      "path": "evals/routing-audit.json",
+      "sha256": "2bc4567aa4101254c97f913afa98fecc720d0d08780d314f7558e69f4a42bb0f",
+      "bytes": 2697
+    },
+    {
+      "path": "evals/routing-results.json",
+      "sha256": "2477c5679b0d36b630b24558f9ac7339e47f16866163f00f6bfd6642b5166c66",
+      "bytes": 4494
+    },
+    {
+      "path": "evals/rubric.json",
+      "sha256": "46201dc5d0d8edf94c6c8d6b8c41b3a084d0b6d838fe40fce78c12a3dd4e4b7c",
+      "bytes": 2665
+    },
+    {
+      "path": "evals/tasks.json",
+      "sha256": "8a78ac36f86e4f990883ffa37c91b5d0119581ccb43b6457b7194ac3714694d7",
+      "bytes": 6038
+    },
+    {
+      "path": "examples/REQUESTS_RU.md",
+      "sha256": "57edfc9ecb3b9e6c7e1737648355d812f9251fc1b4ab4d07829eb87601efcebe",
+      "bytes": 1138
+    },
+    {
+      "path": "examples/service-launch/README.md",
+      "sha256": "80d57268504f634752a434b46beea7ece767d0efc37f5598c203857e83b8370b",
+      "bytes": 1823
+    },
+    {
+      "path": "examples/service-launch/audit.md",
+      "sha256": "36801847e304e9db353bc6ce6e0ad70062da0d048f041cc2709d4293c6f13e05",
+      "bytes": 1822
+    },
+    {
+      "path": "examples/service-launch/before.html",
+      "sha256": "fd9f2eb070786c7015fc04efba87cc5028c37d0a2b7bda97c5ad443e694e0250",
+      "bytes": 454
+    },
+    {
+      "path": "examples/service-launch/brief.json",
+      "sha256": "30ef3ffdc1712897570e26edad33a8e3ab3235aa14ec8ac6074868c88c185ebb",
+      "bytes": 520
+    },
+    {
+      "path": "examples/service-launch/checks.json",
+      "sha256": "cc7da4f9f5a8f9a313d89fda7d70878540d9e9fd578ffe067ad8d8f0d99e2ff4",
+      "bytes": 1125
+    },
+    {
+      "path": "examples/service-launch/content.md",
+      "sha256": "8d248696386d46b56b57cd9b67d38dae2429c25395555d271424805748614f17",
+      "bytes": 3184
+    },
+    {
+      "path": "examples/service-launch/landing.html",
+      "sha256": "580b61aa79acb86623a2b45f26a38a857e8ec33ba4ed156a23f3662480365e33",
+      "bytes": 7506
+    },
+    {
+      "path": "licenses/ECC-MIT.txt",
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+      "bytes": 1071
+    },
+    {
+      "path": "licenses/Playwright-CLI-Apache-2.0.txt",
+      "sha256": "9c6c5f61c287182a4e285dab62add540b087adff2f009a5a07450f1da47cd753",
+      "bytes": 11352
+    },
+    {
+      "path": "licenses/UI-UX-Pro-Max-MIT.txt",
+      "sha256": "0cdf406e8682b67702d9875c3c2fc47fc095908aea184f2b1dc4566780385142",
+      "bytes": 1076
+    },
+    {
+      "path": "licenses/YouTube-Agent-Skill-MIT.txt",
+      "sha256": "2c803dc2abf787b7da2569b67606b849a3c94728fd86cb4f6b6a8889acac9b45",
+      "bytes": 1074
+    },
+    {
+      "path": "licenses/ru-design-polish-LICENSE.txt",
+      "sha256": "72bdc6c2866074f26236c6313f44acb6e26dd58e605aa7aa8158f4ab7ef9b069",
+      "bytes": 10767
+    },
+    {
+      "path": "licenses/ru-design-polish-NOTICE.md",
+      "sha256": "1b347de5ccbdc461dce1fd4d0a8d4e517c30d0dbd3b693cec5db2e651dbd668c",
+      "bytes": 504
+    },
+    {
+      "path": "licenses/ru-frontend-design-LICENSE.txt",
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+      "bytes": 10175
+    },
+    {
+      "path": "licenses/ru-web-design-audit-LICENSE.txt",
+      "sha256": "77cd4cd8ef5f5618b75c441dca55f2b94b2efa9738ce448b7c24904600e19863",
+      "bytes": 1069
+    },
+    {
+      "path": "licenses/ru-webapp-testing-LICENSE.txt",
+      "sha256": "14099b9c79d031b9d4b32c736a4e20f2b941f52dd79500532d62d26dd716110c",
+      "bytes": 11346
+    },
+    {
+      "path": "references/action-record-template.md",
+      "sha256": "173da1eecf5ed56d74b116781056470f5b1245c950c3df6dfd9311b7c84d9a09",
+      "bytes": 1806
+    },
+    {
+      "path": "references/capability-check.md",
+      "sha256": "493a81b5aa9a0fc2848741f55f5b3b655ba2faf5fa26dfd59e6c9775a7e264be",
+      "bytes": 4103
+    },
+    {
+      "path": "references/catalog.json",
+      "sha256": "15fc33627a6d81dc5159b8a2dc5cb82fa00e63e1d88823cab6a6ce7a411441be",
+      "bytes": 56019
+    },
+    {
+      "path": "references/commands.json",
+      "sha256": "9e3d4ca43df6af3a3686b895aecda6a2447d19bc00a7d4307e73646d76a79776",
+      "bytes": 2569
+    },
+    {
+      "path": "references/core/automations.md",
+      "sha256": "2fbe9b3f044031e44b4ea54e9cadc8066fe835cb5e66dec836c744dc42c818bd",
+      "bytes": 2249
+    },
+    {
+      "path": "references/core/context-budget.md",
+      "sha256": "7b4c744d999bcf3034be41914e9ebe0b8d1210d35c79279f8e36a13a6a822e4f",
+      "bytes": 2569
+    },
+    {
+      "path": "references/core/dispatcher.md",
+      "sha256": "1302daffa975117d62fefafc38e6a08c649c26f3b856221ca8716294648b7029",
+      "bytes": 3162
+    },
+    {
+      "path": "references/core/documents.md",
+      "sha256": "103e61c95abf14773caf4f4cbdce70287d5079e4827716ba4a82f0047a04372a",
+      "bytes": 1311
+    },
+    {
+      "path": "references/core/events.md",
+      "sha256": "dd80a79d4988a3c246076cf35ceba230cdbeceafc47d5a453ac13460baa06287",
+      "bytes": 1277
+    },
+    {
+      "path": "references/core/integrations.md",
+      "sha256": "87f05ee64a870687d182c2ab19ed9029ca4176847a9dc27503ea556eda2224ba",
+      "bytes": 2517
+    },
+    {
+      "path": "references/core/learning.md",
+      "sha256": "fe26d6e47a29203b202d92de737f11bd3cec0782c3401d4157b19f785baf1c50",
+      "bytes": 1934
+    },
+    {
+      "path": "references/core/marketing.md",
+      "sha256": "ba4f0e4c25c214303824b5ec866235091c8d2851233b353ae4d1a168ddb9ad32",
+      "bytes": 1743
+    },
+    {
+      "path": "references/core/media.md",
+      "sha256": "d83e5b5be1bba7ba59b18c715b12730c24a49cff9c1190985be146c7b65b0ff1",
+      "bytes": 2297
+    },
+    {
+      "path": "references/core/memory.md",
+      "sha256": "74027efabd392827514db3fd0a70b524de6ec9afbccf23a77e1752cdfa0052c5",
+      "bytes": 9464
+    },
+    {
+      "path": "references/core/planning.md",
+      "sha256": "067ed5583ccf582b3cfae749dd2c3d67e66e81f712c369d3380dd2d02f5e94f3",
+      "bytes": 3207
+    },
+    {
+      "path": "references/core/portability.md",
+      "sha256": "fc9788496171aa5f4245972a3852254c376baaba62fcde71888522acecf62f92",
+      "bytes": 1819
+    },
+    {
+      "path": "references/core/product-cards.md",
+      "sha256": "abdc6182a07054a506984b9b05419e175f1df5996d0c28d61200b6e7ab59be9b",
+      "bytes": 985
+    },
+    {
+      "path": "references/core/quality.md",
+      "sha256": "4e872a14c9bb0ed12dadc18d82cf716573caca5d325dcd3f6d1f574d8373ae0a",
+      "bytes": 3171
+    },
+    {
+      "path": "references/core/research.md",
+      "sha256": "3a0102a9b31abbd28b3527b4510f1db1cbaced2640fed38b02d9c4e7a9834829",
+      "bytes": 1476
+    },
+    {
+      "path": "references/core/sites.md",
+      "sha256": "021d55b7ac648b9ab3bbb2d354b99c699daf7ba388b9d4887d4fdd8a3516f39b",
+      "bytes": 1749
+    },
+    {
+      "path": "references/core/skill-management.md",
+      "sha256": "5426a3a40304f5efa239a4518dfa665d0d69e05fb21a2996d010acf91b153088",
+      "bytes": 2435
+    },
+    {
+      "path": "references/core/software.md",
+      "sha256": "ba770fb843884e726e578870036a5a23907f59b557c86614541497b7fb14e1ee",
+      "bytes": 1525
+    },
+    {
+      "path": "references/extensions/arena-3.md",
+      "sha256": "6098d87213771a95d53a9a3747fb2cb9aadff92bcf60456b86a3dc257e696a08",
+      "bytes": 2511
+    },
+    {
+      "path": "references/extensions/design-library.json",
+      "sha256": "92ae75ded9c7b14fca84f0e5fb4d79484a4c5ad4e51d24ca40030cafef55b0ac",
+      "bytes": 8580
+    },
+    {
+      "path": "references/extensions/design-reference.md",
+      "sha256": "ec94caba6c7073c970c9780bdabd98a3ec0360c229d98d8333d7b4798c6afa26",
+      "bytes": 3921
+    },
+    {
+      "path": "references/extensions/playwright-cli.md",
+      "sha256": "688de2b83c9fddc9193f5a8a8c603fb986695f6a53771c1142cfb1fd78b56492",
+      "bytes": 5983
+    },
+    {
+      "path": "references/extensions/react-performance.md",
+      "sha256": "e711c2b861003843c05e617f25d8693acc922c6930e5cc7406988583dc3808b1",
+      "bytes": 6127
+    },
+    {
+      "path": "references/extensions/remotion-production.md",
+      "sha256": "363b1303542142ff81f0592828d5daf5a279163b19b10eaf3c217a0f559c9e9f",
+      "bytes": 6090
+    },
+    {
+      "path": "references/extensions/skill-discovery.md",
+      "sha256": "de9edbf5dbc294f7c1f5452d418b9a1f78e2150ad4fe69c54cd0a8d342a05b1c",
+      "bytes": 3589
+    },
+    {
+      "path": "references/extensions/sources.json",
+      "sha256": "e16b549797254925974d206542bb5598c10855dd567ef454c6f7f1a7a5d41a63",
+      "bytes": 6274
+    },
+    {
+      "path": "references/extensions/youtube-sources.json",
+      "sha256": "127bc0cf10730366c10055743174d3ad4fcde6d469b7c210e199148a73d6d37e",
+      "bytes": 1379
+    },
+    {
+      "path": "references/guides/content.md",
+      "sha256": "82b3271fcabf0563d2cd622acc58821cecc80d000093570d257160e7d25b265a",
+      "bytes": 3505
+    },
+    {
+      "path": "references/guides/conversion.md",
+      "sha256": "fb067fe26582693c0ef6dde4a9babf2469f91c42c54ec607785789aee7c07a75",
+      "bytes": 3899
+    },
+    {
+      "path": "references/guides/distribution.md",
+      "sha256": "f22975ef817614a03cece1e4d4b2f481e45f3a8d54851cc3236884b63bf70bda",
+      "bytes": 3714
+    },
+    {
+      "path": "references/guides/economics.md",
+      "sha256": "a87d7d825da0af450ae5554a7a515160ba5558bd539c485fa9a7d4ee7defadb1",
+      "bytes": 3883
+    },
+    {
+      "path": "references/guides/research.md",
+      "sha256": "53a27c6be3259c1a0e807cbe320f74ba79fd368ad4d8f860dbb7ca1a7263b988",
+      "bytes": 3370
+    },
+    {
+      "path": "references/guides/sales.md",
+      "sha256": "82a6c5dd63b1c7bba93fbde8905baa6b8ef843b0a2f6972b105542f1e3ae7011",
+      "bytes": 3286
+    },
+    {
+      "path": "references/merge-decisions.md",
+      "sha256": "54d032dde2afd7a76f32e485aef8234c4b389e5d6cfab544d84f1913e6a83f00",
+      "bytes": 5099
+    },
+    {
+      "path": "references/merge-map.json",
+      "sha256": "0166c78c5d18bdff392ab7e357a368c882384fc6acbb1d9c888a17c11cbfb178",
+      "bytes": 41194
+    },
+    {
+      "path": "references/modules/ru-ab-testing.md",
+      "sha256": "f5f10e8f10052d6adc5d209314e138050b1ae4c2ce0a73fe3c320a7b9b2114fe",
+      "bytes": 4158
+    },
+    {
+      "path": "references/modules/ru-ad-creative.md",
+      "sha256": "b32d20c82bbff97e3181c9e379fa36461ea6414cba2e940e7ca4ea9143da0313",
+      "bytes": 3720
+    },
+    {
+      "path": "references/modules/ru-ads.md",
+      "sha256": "2d7f8e3f18242d22c3a7ac8b69961951673ba214a9d42bab00f3309a25f7e1c5",
+      "bytes": 4014
+    },
+    {
+      "path": "references/modules/ru-ai-seo.md",
+      "sha256": "82a9d84bbefa6e509324a52e800c4097a23be46fba2ce7eed1fc3d3ca47ccc04",
+      "bytes": 3960
+    },
+    {
+      "path": "references/modules/ru-analytics.md",
+      "sha256": "a39a4c3726f81b240787ec55ada3d26443f0416845aee492003139d340447069",
+      "bytes": 3920
+    },
+    {
+      "path": "references/modules/ru-api-integration.md",
+      "sha256": "1af63260b1ac2ce77e29fa8dc2d1f87d94f9fb7d9b18d6e82d0f02d0647c7a81",
+      "bytes": 2724
+    },
+    {
+      "path": "references/modules/ru-aso.md",
+      "sha256": "29c4785ed0ddcaad0b0dbc98e67536dedb814d5900f8abdd0a64079fa68b14db",
+      "bytes": 3756
+    },
+    {
+      "path": "references/modules/ru-attribution.md",
+      "sha256": "23e213dee9f1752cc5eefbff8c8c1c8c54c33a1525464a0b9bad90614043b427",
+      "bytes": 3908
+    },
+    {
+      "path": "references/modules/ru-brand-voice.md",
+      "sha256": "56dfcb02d8b116672a4a08d78f4ab9481d065c4d8fbeebc3af972fdd1c93fcec",
+      "bytes": 2348
+    },
+    {
+      "path": "references/modules/ru-churn-prevention.md",
+      "sha256": "3600d3167e0e86620c76f433c7dae1e35b87d171da4bf5e60b2b40e5c344a120",
+      "bytes": 3768
+    },
+    {
+      "path": "references/modules/ru-co-marketing.md",
+      "sha256": "87dc23566dc39bfacf46adfcde3529fcc718608d8b4b57852a82223f858ca945",
+      "bytes": 3803
+    },
+    {
+      "path": "references/modules/ru-cold-email.md",
+      "sha256": "ced8486400005e447e59d496578a190b6a5aed6a04093c46249a94394d407bf0",
+      "bytes": 3792
+    },
+    {
+      "path": "references/modules/ru-community-marketing.md",
+      "sha256": "c5312cce98cc5547a234d53db85936d5f7a58df947cea28b594665b3a021ceb1",
+      "bytes": 3769
+    },
+    {
+      "path": "references/modules/ru-comparative-research.md",
+      "sha256": "e7344a208aa902cee57f5f13d52f5079499abd78dce139354abe5353ad429828",
+      "bytes": 2619
+    },
+    {
+      "path": "references/modules/ru-competitor-profiling.md",
+      "sha256": "7441df15806702b8e70551576e19da67f4af48832cdfeaf5509981ae0097e0dd",
+      "bytes": 3963
+    },
+    {
+      "path": "references/modules/ru-competitors.md",
+      "sha256": "b594f1cc3e68501f3097c68885f61f1ba96d75c0047a23e4cc5d450bfaffae32",
+      "bytes": 3691
+    },
+    {
+      "path": "references/modules/ru-content-strategy.md",
+      "sha256": "b3bf1b0191f34ba0ac8f269d51d786467290108da4cf7ce89ffb206003f3c336",
+      "bytes": 3817
+    },
+    {
+      "path": "references/modules/ru-copy-editing.md",
+      "sha256": "9493b38190419bc7612eb3699b9032440b4c608c1916c0a8781a5c8e15fa6a05",
+      "bytes": 3740
+    },
+    {
+      "path": "references/modules/ru-copywriting.md",
+      "sha256": "5d5c36d47aace29eba05143bfab3930d73a2908d110266330471d43d1d1f0ac2",
+      "bytes": 3883
+    },
+    {
+      "path": "references/modules/ru-cro.md",
+      "sha256": "e6cf23af97f4e8a671e689b841a8cb7d9e3bf9325dc4643f54d4b88755a62d9a",
+      "bytes": 3994
+    },
+    {
+      "path": "references/modules/ru-customer-research.md",
+      "sha256": "31a50115d645a2a6a2ba2644ff33681fed51d9d41278b956db858ee985a78615",
+      "bytes": 4296
+    },
+    {
+      "path": "references/modules/ru-database.md",
+      "sha256": "160e19085b47fe08fbf055e16dc2834630ac8d70a3d2ecbcf8c55d09508e12fc",
+      "bytes": 2538
+    },
+    {
+      "path": "references/modules/ru-design-polish.md",
+      "sha256": "ee8be14d5e021c7d248426ac6c3df212d22e4560577e138165ef000e3ec81d84",
+      "bytes": 9527
+    },
+    {
+      "path": "references/modules/ru-directory-submissions.md",
+      "sha256": "d6df859a6c2ea7f35387c95d3991643302a6977745d6cf1e12a2b01079ef471e",
+      "bytes": 3768
+    },
+    {
+      "path": "references/modules/ru-docker-deploy.md",
+      "sha256": "185b7f274467eb6fa70c67121af5b53ca47d354ba1c2ed2be129464f6aff7bce",
+      "bytes": 2474
+    },
+    {
+      "path": "references/modules/ru-document-check.md",
+      "sha256": "29811dbfe171c48781d4fee493f0689a889336d88624369b610a90de02f92784",
+      "bytes": 2531
+    },
+    {
+      "path": "references/modules/ru-emails.md",
+      "sha256": "ba7872066d5e8e8129c95d7c46acb0878e290375591c1aa9efe24019783eab44",
+      "bytes": 3732
+    },
+    {
+      "path": "references/modules/ru-events.md",
+      "sha256": "fa433bf018cd5f5351b6f4d66237549572ea52ef295aba34abfad8fa8e41f2ad",
+      "bytes": 3707
+    },
+    {
+      "path": "references/modules/ru-free-tools.md",
+      "sha256": "4b1f1bbe3058b68f816a0d1534226fdc2d15165fd85cf32f41fd3dd07fc390f5",
+      "bytes": 3798
+    },
+    {
+      "path": "references/modules/ru-frontend-design.md",
+      "sha256": "05175976ff59fc03a49d2edb75a1912e19ee922b0bb279481c93c73d193f2339",
+      "bytes": 15571
+    },
+    {
+      "path": "references/modules/ru-frontend-implementation.md",
+      "sha256": "80a46df0a40890f5d3e8ee27613abd8c7ef2c26462f6d784cf1fc685686862ca",
+      "bytes": 3049
+    },
+    {
+      "path": "references/modules/ru-github-workflow.md",
+      "sha256": "46ced9a0d223473a70c333235a72422f9b8cf74c761068937ff131416fe51ba1",
+      "bytes": 2513
+    },
+    {
+      "path": "references/modules/ru-image-production.md",
+      "sha256": "7c31dc97555a2878a461889f43f36f9c1ab25631528133c95bdf6e0007814c71",
+      "bytes": 2722
+    },
+    {
+      "path": "references/modules/ru-image.md",
+      "sha256": "33a5b68372d81423c04d60b2dae8c407f18e6b86624d1d068de3ffcbbd351da4",
+      "bytes": 3788
+    },
+    {
+      "path": "references/modules/ru-influencer-marketing.md",
+      "sha256": "2f80499d5ceebf34c0d66ddeed1fb2c4bd6fb8fe868f1d13dc4f7910851758a1",
+      "bytes": 3767
+    },
+    {
+      "path": "references/modules/ru-launch.md",
+      "sha256": "9ec4618d4457e8e66d6c332e632271bbb66433a158af077aea76937f5473d868",
+      "bytes": 3707
+    },
+    {
+      "path": "references/modules/ru-lead-magnets.md",
+      "sha256": "8b3c824f3b813c08051dd022255116e2f5dd8047d3ab8b7a34ca4a6122c72947",
+      "bytes": 3627
+    },
+    {
+      "path": "references/modules/ru-literature-review.md",
+      "sha256": "993f5a7d3536f718465d62c84524e35f9d2662cd65da596fd35d82c949243e7e",
+      "bytes": 2673
+    },
+    {
+      "path": "references/modules/ru-marketing-council.md",
+      "sha256": "6bb53747e870ad19aac6b6bad822a6eb39073a8295079f096b01ba5678152681",
+      "bytes": 3885
+    },
+    {
+      "path": "references/modules/ru-marketing-ideas.md",
+      "sha256": "670efd0aa759f08b99f77e644f876aabc498894721c1ced1836818f9b1b32050",
+      "bytes": 3760
+    },
+    {
+      "path": "references/modules/ru-marketing-loops.md",
+      "sha256": "878f2a30c29cfcb5ec03743ea8cdf37c4f63b4268774e35d0365c9509d1b55e6",
+      "bytes": 4166
+    },
+    {
+      "path": "references/modules/ru-marketing-plan.md",
+      "sha256": "7dbcd6e8244a13de5ed2d2eb890aa9d0d2e0c0d33cefb02d60a1a0d6e528c11b",
+      "bytes": 4381
+    },
+    {
+      "path": "references/modules/ru-marketing-psychology.md",
+      "sha256": "889e8e4b5b81b8f32741ebefdbffb788f2598c25d14942132f68cff0c4dc939a",
+      "bytes": 3882
+    },
+    {
+      "path": "references/modules/ru-media-editing.md",
+      "sha256": "c54bc078dec5f553305ffed1b69deb391738eebf00d3c6f73c387fa6282cd593",
+      "bytes": 4568
+    },
+    {
+      "path": "references/modules/ru-model-evaluation.md",
+      "sha256": "de7f36cf68dc215faa5d1c0e159bc2e16bf05f65528cf934655dcd8eb6bdf6c9",
+      "bytes": 2939
+    },
+    {
+      "path": "references/modules/ru-offers.md",
+      "sha256": "bba560abdfcc68b57bb3d9967df0e35eaf51c3cb07981ae0ac7ed2716b006cb7",
+      "bytes": 3765
+    },
+    {
+      "path": "references/modules/ru-onboarding.md",
+      "sha256": "316862389de2443fd42a7c4522df87785e9e9909dc1192f6595eaf7c7d835d6c",
+      "bytes": 3780
+    },
+    {
+      "path": "references/modules/ru-paywalls.md",
+      "sha256": "db4e157e20779164b5203a42012b9b4bb36e21cc789cf9822c8528cfd101b4b9",
+      "bytes": 3544
+    },
+    {
+      "path": "references/modules/ru-popups.md",
+      "sha256": "812687064fbe78ec8561e682174c923535df34c4e9b28ddc542c1dfe8d125604",
+      "bytes": 3508
+    },
+    {
+      "path": "references/modules/ru-pricing.md",
+      "sha256": "e8e79dd014dd114e62cb3bb2deddb03339d0314d0ccfc0e394ff6552fd24cbad",
+      "bytes": 3872
+    },
+    {
+      "path": "references/modules/ru-probabilistic-review.md",
+      "sha256": "41155819b413490c46eb70ba0453c0548182156e74c21b07e76ca90ef6680a1c",
+      "bytes": 2583
+    },
+    {
+      "path": "references/modules/ru-product-cards.md",
+      "sha256": "0b418576eab4240694a953ef1a57fa29b3a9b29c2721ba56d26738ca591655c3",
+      "bytes": 3564
+    },
+    {
+      "path": "references/modules/ru-product-marketing.md",
+      "sha256": "46656a942cc0ae6b911cffdffc5e092f194149e8894edd21e4e9fb5ff7c91e7f",
+      "bytes": 3978
+    },
+    {
+      "path": "references/modules/ru-programmatic-seo.md",
+      "sha256": "20983336acd24d44b17379ddaa655d03d207aaacc77be956f129c2ae918fe760",
+      "bytes": 3775
+    },
+    {
+      "path": "references/modules/ru-prospecting.md",
+      "sha256": "b7e0e6cdcb52ebe6cd02178e328df5e95f61f0e243131914a96c628a72dd15c0",
+      "bytes": 3801
+    },
+    {
+      "path": "references/modules/ru-public-relations.md",
+      "sha256": "ff1fa53d4af6ccf708eef92bec4bfbaa4a1808471121f47876e869f65ba543d9",
+      "bytes": 3944
+    },
+    {
+      "path": "references/modules/ru-python-bot.md",
+      "sha256": "3b13029cff501b170d52d1ed0a9cf9f02b61624f3dc1cbfd7e0223812560614d",
+      "bytes": 2564
+    },
+    {
+      "path": "references/modules/ru-referrals.md",
+      "sha256": "89bee677b0496501a9a3a8599cbc602994ac5f9f28e29adef7a81081077369b6",
+      "bytes": 3617
+    },
+    {
+      "path": "references/modules/ru-reliable-testing.md",
+      "sha256": "5af44e6a3ddcac2030769edb370e98185b50e9f67584a3c983b59f9daed3aa71",
+      "bytes": 2578
+    },
+    {
+      "path": "references/modules/ru-remotion.md",
+      "sha256": "81881a9550d2c639ff4dff739e2b51d07799aa5b2c4e96e21f30aa7d8d29353e",
+      "bytes": 2888
+    },
+    {
+      "path": "references/modules/ru-revops.md",
+      "sha256": "c0fb9aae1eaed34ef465389277d77cf835596eb52a3ab0804403396ae0e6fb9d",
+      "bytes": 3717
+    },
+    {
+      "path": "references/modules/ru-sales-enablement.md",
+      "sha256": "222ad1b38eca9f0434b9b96633904e0520b372b2dbae5c7a5a7e1fd8430b079d",
+      "bytes": 3765
+    },
+    {
+      "path": "references/modules/ru-schema.md",
+      "sha256": "9e70f87000756e93dc9ea1f75f0961b131671b4658caf08d00145ba083f1016e",
+      "bytes": 3415
+    },
+    {
+      "path": "references/modules/ru-security.md",
+      "sha256": "0506414e8c7b0413e840b34f20f5d4bfcb802635cb50fc545d152d507c8685ea",
+      "bytes": 2541
+    },
+    {
+      "path": "references/modules/ru-seo-audit.md",
+      "sha256": "762449789d00120c4fedfddeae0ce720cbd572e8de83689b6015fa9a71bb80b4",
+      "bytes": 3973
+    },
+    {
+      "path": "references/modules/ru-signup.md",
+      "sha256": "70c2f054ce561096cf58280523a4bd91654e326a939e2b34ac05c0939b7cdadb",
+      "bytes": 3644
+    },
+    {
+      "path": "references/modules/ru-site-architecture.md",
+      "sha256": "d88127e13f7dba1315948e8a9eee65a770c56c5fd5019b16c5033767c096c969",
+      "bytes": 3714
+    },
+    {
+      "path": "references/modules/ru-sms.md",
+      "sha256": "cecbfa7e46fc832884e7455cecc66361f27ee75c2b97ad2e574569dac30b8733",
+      "bytes": 3731
+    },
+    {
+      "path": "references/modules/ru-social.md",
+      "sha256": "b7828b0f6ee2c17f1016217a74f61767d28b595da62908b82c63e66566d62c21",
+      "bytes": 3773
+    },
+    {
+      "path": "references/modules/ru-spreadsheet-economics.md",
+      "sha256": "953a72400507b2592251bab08e9b009f67062b962dda04ca50184edb260dfd3b",
+      "bytes": 2378
+    },
+    {
+      "path": "references/modules/ru-storyboard.md",
+      "sha256": "550d6b021dc43882a185ed1569a7581810bf578b3fe51b7a5217de79075b930f",
+      "bytes": 2467
+    },
+    {
+      "path": "references/modules/ru-video.md",
+      "sha256": "50855b544667279895d75fced46b598c750f759346ca80d922a43221f987a1a4",
+      "bytes": 3880
+    },
+    {
+      "path": "references/modules/ru-web-design-audit.md",
+      "sha256": "94609930f47f6527e42d41722f4da7184d7ab37804cbd9f326a0de939d73c1d6",
+      "bytes": 9324
+    },
+    {
+      "path": "references/modules/ru-webapp-testing.md",
+      "sha256": "a5205b8765d14f1098f557bd4cfbb27750dd6491a1170851bf577902fcfc55fa",
+      "bytes": 15219
+    },
+    {
+      "path": "references/modules/ru-youtube-growth.md",
+      "sha256": "d86ec75c7abfe5c4b3d2568ec3f56849bbbb0f2571beefb59ccc30746f9b4257",
+      "bytes": 9436
+    },
+    {
+      "path": "references/pro-v3.md",
+      "sha256": "1b1bb0b8556611a4bad9a7de9758fda06139e76a80073f0e31248ec40faad2d4",
+      "bytes": 38243
+    },
+    {
+      "path": "references/project-context-template.md",
+      "sha256": "3332744878b86c5d6c6ffccd3301c7ba064182be2d53dff9abed5c9d08318a3f",
+      "bytes": 2937
+    },
+    {
+      "path": "references/project-transfer-template.md",
+      "sha256": "64cab816ec3a9fb815d903a0eb37c9d7941f877a8fa6cd79d49ef9911ebf43c3",
+      "bytes": 2021
+    },
+    {
+      "path": "references/quick-start.md",
+      "sha256": "8a6a8c416549bc0007f6ab4d86766be9075b35b83600b88f36a33287f2de842d",
+      "bytes": 3919
+    },
+    {
+      "path": "references/routing.md",
+      "sha256": "00e2cfdf0481582b9853b7c37319222c872a49496f1f64f435be5553ca1c25f6",
+      "bytes": 8730
+    },
+    {
+      "path": "references/ru-context.md",
+      "sha256": "dc87b0f1a2aa4b6b743bb02d39c1e22231766fa40410eaa60ff0fc34878195d4",
+      "bytes": 14476
+    },
+    {
+      "path": "references/source-marketing-v3.json",
+      "sha256": "f709b7a60366f929270ab3b956a92b4a3b616629e3754100cfd049cc309d80e5",
+      "bytes": 60329
+    },
+    {
+      "path": "references/source-os-v1.json",
+      "sha256": "a31c82cf29f4d278bbb72188a303d2d7314eae43a8623b8c00eb1528eed6b1b3",
+      "bytes": 1567
+    },
+    {
+      "path": "references/state/template.json",
+      "sha256": "a9296b32f6109e377fe62b416bf79bbaae85e9b5bb5fac9ec093f1531166d804",
+      "bytes": 117
+    },
+    {
+      "path": "references/system.json",
+      "sha256": "d12781de1c03e2868a55c4c1b320e51813761d8e36f72e7e35ec8f1041f5bd58",
+      "bytes": 1757
+    },
+    {
+      "path": "references/validation-results.json",
+      "sha256": "605dc39570bd8a2db5a6888a9ca6aaf72ce34aa061ec5c35f4c40fc5b12b777a",
+      "bytes": 4523
+    },
+    {
+      "path": "references/workflows.md",
+      "sha256": "e37953b2082fa7af295d7b3b59d35bda88b654fbc861ff894e99a2104108c853",
+      "bytes": 6153
+    },
+    {
+      "path": "scripts/build_release.py",
+      "sha256": "955e05ef9363da8a736f969e79b63f1a4410700672ccb41cbc5c2b7bccf21f07",
+      "bytes": 8348
+    },
+    {
+      "path": "scripts/check_integrity.py",
+      "sha256": "a06432d14117f846b84dee91b7d58ec3dd81beca8d631d87ab99a2875667f19f",
+      "bytes": 925
+    },
+    {
+      "path": "scripts/check_media.py",
+      "sha256": "5148202450c3012d8e23a83a18f44a14d6c05f1e335b9ed0282679637e6aa663",
+      "bytes": 5290
+    },
+    {
+      "path": "scripts/check_telegram.py",
+      "sha256": "635a56724cabeab6137ca47e9dd1cf104d180475dd539ec04078fe9ad0855862",
+      "bytes": 3079
+    },
+    {
+      "path": "scripts/doctor.py",
+      "sha256": "b3421d230eca5f3842b913c2676357132fa982070c1d5f9559e84372e95d101c",
+      "bytes": 1341
+    },
+    {
+      "path": "scripts/os.py",
+      "sha256": "8544a6101a17eba15dbbe223c6aece739b862487cf8612e6662385c0aa96a303",
+      "bytes": 23442
+    },
+    {
+      "path": "scripts/run_checks.py",
+      "sha256": "17d7bbc4c4923f23d83fffc4cf19b068d912b3978492cac9f30b3d869c207fa4",
+      "bytes": 2705
+    },
+    {
+      "path": "scripts/state.py",
+      "sha256": "c953f7dae7b2fa8d26e28aa1e4332ea680299cdcfc93e9b3051d8717baddea8a",
+      "bytes": 10804
+    },
+    {
+      "path": "scripts/test_demo.py",
+      "sha256": "1bc36d2688eeccfce27b50a665864eacedd84b58708e746b856c57ae69b3678b",
+      "bytes": 3308
+    },
+    {
+      "path": "scripts/test_media.py",
+      "sha256": "dad1bf656b4f4f8c87b81f18ab42b97ed87f17ca91034c18ee09a2cc97621fc6",
+      "bytes": 2098
+    },
+    {
+      "path": "scripts/test_router.py",
+      "sha256": "75854d7195d7ccba997e16ffdbbf4f22c33899548daeb3ed90dd9963157e4bfe",
+      "bytes": 10625
+    },
+    {
+      "path": "scripts/test_state.py",
+      "sha256": "de364faeeccf43bd797f0a2de71ba731ca9a7b8618ec60b1a4488e89c1c0ffd0",
+      "bytes": 10070
+    },
+    {
+      "path": "scripts/test_telegram.py",
+      "sha256": "f9e8527cef2694745922ba9921df47eca4090f6c1f903893c5243472971e33b7",
+      "bytes": 1510
+    },
+    {
+      "path": "scripts/test_youtube.py",
+      "sha256": "89c9fc448f76516d3f2236debb69d427f611309c574ac872bc5d768e11e855be",
+      "bytes": 4079
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "e5b908ef942b3b3ac68f7f81d21c688e90181e0ec02d5c1b08327df5ea9ee97a",
+      "bytes": 7798
+    },
+    {
+      "path": "scripts/youtube.py",
+      "sha256": "c7ba926de9da1c51f444a845a723f139dd39e81d4347193b0dae4346c8e9dc6f",
+      "bytes": 11418
+    }
+  ]
+}

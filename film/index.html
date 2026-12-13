@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Места́ · Чей-то план на вечер</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:MB;src:url(assets/Bold.ttf)}
+@font-face{font-family:MM;src:url(assets/Medium.ttf)}
+@font-face{font-family:LI;src:url(assets/Italic.ttf)}
+body{margin:0;background:#09090b;display:grid;place-items:center;min-height:100vh}
+#film{width:min(100vw,56.25vh);aspect-ratio:9/16}
+canvas{display:block;width:100%;height:100%}
+</style>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="assets/brand.js"></script>
+<script src="film.js"></script>
+</head>
+<body>
+<main id="film" data-composition-id="mesta" data-width="1080" data-height="1920" data-start="0" data-duration="20" data-fps="30">
+<canvas class="clip" data-start="0" data-duration="20" data-track-index="0" data-track-kind="graphics" width="1080" height="1920" id="scene" aria-label="Город, озеро, публикация в Местах и встреча друзей"></canvas>
+<audio id="score" class="clip" data-start="0" data-duration="20" data-track-index="1" src="assets/mix.wav" preload="auto"></audio>
+</main>
+<script>
+window.__timelines=window.__timelines||{};
+Promise.all(['MB','MM','LI'].map(f=>document.fonts.load('36px '+f,'Озерки'))).then(()=>{
+  const draw=makeFilm(document.getElementById('scene'),(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h}),Path2D,brandPaths)
+  const frame={seconds:0},timeline=gsap.timeline({paused:true})
+  const paint=t=>draw(Math.max(0,Math.min(599/30,t)))
+  timeline.to(frame,{seconds:20,ease:'none',duration:20,onUpdate:()=>paint(frame.seconds)},0)
+  ;['У метро','Озерки','Новое место','Лента','Встреча','Места'].forEach((l,i)=>timeline.addLabel(l,[0,2.5,6,10,14,17][i]))
+  window.addEventListener('hf-seek',e=>paint(e.detail.time))
+  paint(0)
+  window.__timelines.mesta=timeline
+})
+</script>
+</body>
+</html>

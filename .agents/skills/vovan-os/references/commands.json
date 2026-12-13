@@ -1,0 +1,105 @@
+{
+  "commands": [
+    {
+      "say": "Сделай карточки товара",
+      "core": "product-cards"
+    },
+    {
+      "say": "Создай изображение",
+      "core": "media"
+    },
+    {
+      "say": "Создай видео",
+      "core": "media"
+    },
+    {
+      "say": "Собери сайт",
+      "core": "sites"
+    },
+    {
+      "say": "Подготовь документ",
+      "core": "documents"
+    },
+    {
+      "say": "Найди и сравни варианты",
+      "core": "research"
+    },
+    {
+      "say": "Собери рекламную кампанию",
+      "core": "marketing"
+    },
+    {
+      "say": "Составь план",
+      "core": "planning"
+    },
+    {
+      "say": "Проверь результат",
+      "core": "quality"
+    },
+    {
+      "say": "Сохрани состояние проекта",
+      "core": "memory"
+    },
+    {
+      "say": "Продолжи проект",
+      "core": "memory"
+    },
+    {
+      "say": "Запомни полезный приём",
+      "core": "learning"
+    },
+    {
+      "say": "Покажи усвоенные правила",
+      "core": "learning"
+    },
+    {
+      "say": "Настрой повторяющуюся задачу",
+      "core": "automations"
+    },
+    {
+      "say": "Создай наш навык",
+      "core": "skill-management"
+    },
+    {
+      "say": "Улучши наши навыки",
+      "core": "skill-management"
+    },
+    {
+      "say": "Проверь доступные возможности",
+      "core": "integrations"
+    },
+    {
+      "say": "Покажи фактические затраты",
+      "core": "context-budget"
+    },
+    {
+      "say": "Арена 3: сравни три подхода",
+      "core": "quality",
+      "path": "references/extensions/arena-3.md"
+    },
+    {
+      "say": "Создай паспорт проекта",
+      "core": "memory",
+      "path": "references/project-context-template.md"
+    },
+    {
+      "say": "Подготовь передачу проекта в другой чат",
+      "core": "memory",
+      "path": "references/project-transfer-template.md"
+    },
+    {
+      "say": "Покажи мои проекты",
+      "core": "memory"
+    },
+    {
+      "say": "Быстрый старт",
+      "core": "dispatcher",
+      "path": "references/quick-start.md"
+    },
+    {
+      "say": "Проверь подключения",
+      "core": "integrations",
+      "path": "references/capability-check.md"
+    }
+  ]
+}

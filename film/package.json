@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "scripts": {
+    "frames": "node render.cjs && node render.cjs cuts",
+    "master": "node render.cjs render",
+    "mobile": "node mobile.cjs",
+    "brief": "node brief.cjs",
+    "build": "npm run frames && npm run master && npm run mobile && npm run brief"
+  },
+  "dependencies": {
+    "@expo-google-fonts/lora": "0.4.2",
+    "@expo-google-fonts/manrope": "0.4.3",
+    "@ffmpeg-installer/win32-x64": "4.1.0",
+    "@ffprobe-installer/win32-x64": "5.1.0",
+    "@napi-rs/canvas": "0.1.100",
+    "gsap": "3.15.1"
+  },
+  "devDependencies": {
+    "marked": "17.0.5"
+  }
+}

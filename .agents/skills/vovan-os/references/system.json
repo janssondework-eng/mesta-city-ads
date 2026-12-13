@@ -1,0 +1,44 @@
+{
+  "name": "Vovan OS",
+  "version": "4.4.1",
+  "language": "ru",
+  "updated_at": "2026-12-12",
+  "repository": "https://github.com/Grezorg/vovan-marketing-skills",
+  "counts": {
+    "subject_modules": 75,
+    "retained_marketing_design_modules": 54,
+    "new_consolidated_modules": 21,
+    "core_modules": 18,
+    "russian_guides": 6,
+    "commands": 24
+  },
+  "runtime": {
+    "automatic_hooks": false,
+    "background_learning": false,
+    "module_loading": "Чтение нужных обычных файлов",
+    "automations": "Только реальные задачи по конкретному поручению",
+    "secrets": "Не хранить в репозитории",
+    "personal_state": "Отдельно от публичного источника"
+  },
+  "source_revisions": {
+    "marketing": "dc82ebac49e3686838e95c9346f1b5469fc19331",
+    "ecc": "b92f181b3b748d1abbc2afd94af6aa7d8c8fca29"
+  },
+  "packaging": "Один SKILL.md; 75 русских предметных страниц в references/modules/.",
+  "extensions": {
+    "remotion": "references/extensions/remotion-production.md",
+    "react": "references/extensions/react-performance.md",
+    "playwright_cli": "references/extensions/playwright-cli.md",
+    "design": "references/extensions/design-reference.md",
+    "discovery": "references/extensions/skill-discovery.md",
+    "provenance": "references/extensions/sources.json",
+    "youtube": "references/modules/ru-youtube-growth.md",
+    "arena_3": "references/extensions/arena-3.md"
+  },
+  "entry_points": {
+    "start": "references/quick-start.md",
+    "workflows": "references/workflows.md",
+    "capabilities": "references/capability-check.md",
+    "examples": "examples/service-launch/README.md"
+  }
+}
