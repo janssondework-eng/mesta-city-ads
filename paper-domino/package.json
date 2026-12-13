@@ -15,7 +15,10 @@
     "manga:studio": "remotion studio manga/src.jsx --public-dir=manga/art --no-open",
     "prepixel": "node -e \"require('fs').mkdirSync('test/rpg',{recursive:true})\"",
     "pixel": "remotion render pixel-rpg/src.jsx PixelRPG test/rpg/rebuild.mp4 --public-dir=pixel-rpg/art --concurrency=4 --crf=15 --image-format=png --audio-bitrate=256k --color-space=bt709 --timeout=90000",
-    "pixel:studio": "remotion studio pixel-rpg/src.jsx --public-dir=pixel-rpg/art --no-open"
+    "pixel:studio": "remotion studio pixel-rpg/src.jsx --public-dir=pixel-rpg/art --no-open",
+    "prewhale": "node -e \"require('fs').mkdirSync('test/whale',{recursive:true})\"",
+    "whale": "remotion render whale/src.jsx Whale test/whale/rebuild.mp4 --public-dir=whale/art --concurrency=5 --crf=15 --image-format=png --audio-bitrate=256k --color-space=bt709 --timeout=90000",
+    "whale:studio": "remotion studio whale/src.jsx --public-dir=whale/art --no-open"
   },
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.21.0",
